@@ -1,0 +1,6 @@
+# не публиковать на ivnv.me
+index.backup-*.html
+index-option2.html
+ai-native-experimental.html
+*.bak
+*.bak2
